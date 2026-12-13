@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=hyomin100731&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/hyomin100731"
+  width="600"
+  height="300"
+/>
+</a>
