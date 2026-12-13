@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi! WELCOME TO MY GITHUB!!
 
 <!--
 **hyomin100731/hyomin100731** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
